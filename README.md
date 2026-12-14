@@ -1,71 +1,122 @@
+
 # DarkVendrick PC Monitor
 
-**Real-Time Hardware Monitoring • Gaming Performance Analytics • Fantasy Live Dashboard**
+**Your PC. Your Home.**
 
-**Windows | v6.2.6  | Czech UI**
+Real-Time Hardware Monitoring • Gaming Performance Analytics • Fantasy Live Dashboard
 
-[⬇️ Download for Windows](https://github.com/DarkVendrick/DarkVendrick-Monitor/releases/latest/download/DarkVendrick.PC.Monitor.Setup.exe)
+**Windows | v6.5.0 FINAL BETA | English & Czech | Free**
+
+[⬇️ **Download for Windows**](https://github.com/DarkVendrick/DarkVendrick-Monitor/releases/download/v6.5.0-beta.1/DarkVendrick.PC.Monitor.Setup.exe)
+
+[▶️ **Watch the Official Trailer (CZ)**](https://youtu.be/cv_UHLNvrtQ)
 
 ---
 
 ## Experience PC Monitoring Differently
 
-DarkVendrick PC Monitor combines real-time hardware telemetry, automatic gaming session tracking and detailed performance analytics with a unique dark fantasy visual experience.
+DarkVendrick PC Monitor combines real-time hardware telemetry, automatic gaming session tracking and detailed performance analytics with an immersive dark fantasy environment.
 
-Monitor your PC performance, analyze your gaming sessions and explore a dynamic fantasy environment that reacts to weather conditions and time of day.
+More than just hardware monitoring. A world that comes alive alongside your PC.
 
 ## Fantasy Live Dashboard
 
-![DarkVendrick PC Monitor Fantasy Live Dashboard](https://github.com/user-attachments/assets/3e586bd7-8aa3-4e7c-9322-4cf513ccd8ac)
+![DarkVendrick PC Monitor Fantasy Dashboard](https://github.com/user-attachments/assets/f8565247-31f2-4352-ad86-c53623eb1c4f)
 
-*Real-time FPS, CPU and GPU monitoring within the DarkVendrick fantasy environment.*
+*Fantasy Live Dashboard – Weather Engine V2 (Demo Mode).*
 
 ## Features
 
-- **CPU & GPU Monitoring** – Real-time temperatures, loads and hardware statistics
-- **FPS & 1% Low** – Track gaming performance and frame-rate consistency
-- **Automatic Game Detection** – Record gaming sessions automatically
-- **Gaming History** – Analyze previous sessions and performance trends
-- **Network Monitoring** – Monitor network activity and connection statistics
-- **Fantasy Weather Engine** – Dynamic environments with weather and time-of-day variations
-- **Live Dashboard** – Dedicated monitoring interface with secondary-display support
-- **BlackBox Diagnostics** – Export diagnostic information for troubleshooting
+### Fantasy Weather Engine V2
+
+- Dynamic environments based on real-world weather and time of day.
+- Weather Memory for more realistic environmental transitions.
+- Countless atmospheric and weather combinations.
+- Customizable fantasy dashboard.
+- Independent 16:9 and 16:10 layouts.
+- Built-in Layout Editor.
+- Secondary display support.
+
+### Hardware Monitoring
+
+- Real-time CPU and GPU temperatures and utilization.
+- FPS and 1% Low statistics.
+- RAM and VRAM monitoring.
+- Network activity monitoring.
+- Estimated power consumption.
+- Energy usage and electricity cost estimates.
+
+### Gaming History & Analytics
+
+- Automatic game detection.
+- Detailed gaming session history.
+- FPS and temperature statistics.
+- Hardware performance analysis.
+- Gaming energy consumption and cost estimates.
+
+### AI Report
+
+Export recorded PC telemetry and gaming statistics for personalized analysis using external AI assistants such as ChatGPT.
+
+Discover performance trends, temperature behavior, energy consumption and potential hardware bottlenecks.
+
+### Control Center
+
+- Centralized application settings.
+- English and Czech language support.
+- Dashboard and layout customization.
+- Diagnostic and troubleshooting tools.
+- Built-in BlackBox diagnostic export.
+
+---
+
+## Official Trailer
+
+[▶️ **Watch DarkVendrick PC Monitor in action on YouTube (CZ)**](https://youtu.be/cv_UHLNvrtQ)
+
+---
 
 ## Download & Installation
 
-The first public beta is available through GitHub Releases.
+**Current public version: v6.5.0 – Final Beta**
 
-[⬇️ Download for Windows](https://github.com/DarkVendrick/DarkVendrick-Monitor/releases/latest/download/DarkVendrick.PC.Monitor.Setup.exe)
+[⬇️ **Download for Windows**](https://github.com/DarkVendrick/DarkVendrick-Monitor/releases/download/v6.5.0-beta.1/DarkVendrick.PC.Monitor.Setup.exe)
 
-1. Click the download link above to download the installer directly.
-2. Run the installer on Windows.
-3. Launch DarkVendrick PC Monitor.
-4. Explore the dashboard, hardware telemetry and gaming history.
+**Free Download | Windows | 294.54 MB**
 
-## Beta Testing
+1. Click the download link above.
+2. Run the downloaded installer.
+3. Follow the installation instructions.
+4. Launch DarkVendrick PC Monitor and experience your PC differently.
 
-**Current version: v6.2.6**
+[View Release Notes and Previous Versions](https://github.com/DarkVendrick/DarkVendrick-Monitor/releases)
 
-**Language:** Czech only. English and German translations are planned for future releases.
+Existing users should back up important settings and history before upgrading.
 
-**Early Beta Notice:** This is an early public testing version. Installation and compatibility have not yet been verified across different PC configurations. Hardware sensor support and some features may vary depending on your system.
+## Final Beta
 
-Feedback from AMD, Intel and NVIDIA configurations is especially welcome.
+This release represents the final planned public beta phase before the official stable release.
 
-## Feedback & Diagnostics
+Hardware compatibility, sensor availability and individual features may vary depending on your PC configuration.
 
-Found a bug or compatibility issue?
+Feedback from AMD, Intel and NVIDIA systems is especially welcome.
 
-[**Report a Problem – GitHub Issues**](https://github.com/DarkVendrick/DarkVendrick-Monitor/issues)
+## Privacy & Diagnostics
 
-For private diagnostic BlackBox ZIP submissions:
+AI Reports and BlackBox diagnostic exports are shared manually by the user.
 
-**darkvendrick.pcmonitor@gmail.com**
+Please review exported files for personal information before sharing them.
 
-Please review diagnostic files for personal information before sending them. Diagnostic submissions are voluntary. Do not upload private BlackBox archives publicly.
+**Bug Reports:** [GitHub Issues](https://github.com/DarkVendrick/DarkVendrick-Monitor/issues)
+
+**Private BlackBox Diagnostics:** darkvendrick.pcmonitor@gmail.com
+
+Do not upload private diagnostic archives publicly.
 
 ---
 
 **Developed by DarkVendrick**
 
 *Built for gamers who want more than ordinary hardware monitoring.*
+
+**Your PC. Your Home.**
